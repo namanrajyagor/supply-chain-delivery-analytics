@@ -1,0 +1,5 @@
+Shipping Mode,lines,late_rate,avg_delay_when_late,sales,share_of_lines,promised_days,actual_days
+First Class,25270,100.0,1.0,5036377.0,15.4,1.0,2.0
+Second Class,32188,79.8,2.5,6395416.0,19.6,2.0,3.99
+Same Day,8851,47.7,1.0,1747530.0,5.4,0.0,0.48
+Standard Class,98263,39.8,1.51,19608927.0,59.7,4.0,3.99

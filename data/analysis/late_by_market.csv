@@ -1,0 +1,6 @@
+Market,lines,late_rate,avg_delay_when_late,sales,share_of_lines
+Europe,45277,57.8,1.62,9185295.0,27.5
+USCA,24627,57.4,1.62,4836414.0,15.0
+Pacific Asia,34205,57.3,1.62,6736248.0,20.8
+LATAM,49309,56.9,1.62,9824330.0,30.0
+Africa,11154,56.8,1.6,2205963.0,6.8
