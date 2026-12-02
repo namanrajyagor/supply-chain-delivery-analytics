@@ -16,3 +16,6 @@ data/clean/
 # Windows system files
 desktop.ini
 Thumbs.db
+# Tableau: old unpackaged workbook and temporary recovery files
+tableau/*.twb
+*.twbr
